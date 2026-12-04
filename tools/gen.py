@@ -201,6 +201,10 @@ INFO = f'''<div class="info" style="display:flex;flex-direction:column;gap:12px"
 <h3>מדריכים נוספים</h3><ul><li><a href="https://itzikzi.github.io/british-museum-bible-walk/" target="_blank" rel="noopener">מדריך למוזיאון הבריטי</a></li><li><a href="https://itzikzi.github.io/orsay-walk/" target="_blank" rel="noopener">מדריך לאורסה</a></li></ul>
 </div>'''
 
+# date the facts were checked (data/logistics.json researched_on); the date printed in the info text if it is not a plain date
+DATA_DATE = (load('logistics.json') or {}).get('researched_on', '')
+if not re.fullmatch(r'\d{4}-\d\d-\d\d', str(DATA_DATE)): DATA_DATE = '2026-11-21'
+
 def js(x): return json.dumps(x, ensure_ascii=False, separators=(',', ':'))
 block = '\n'.join([
     '/* DATA-BEGIN */',
@@ -211,6 +215,7 @@ block = '\n'.join([
     f'const ROUTES={js({"full": timed(FULL), "short": timed(SHORT)})};',
     f'const PLAN={js({str(k): v for k, v in PLAN.items()})};',
     f'const INFO_HTML={js(INFO)};',
+    f'const DATA_DATE={js(DATA_DATE)};',
     '/* DATA-END */'])
 f = os.path.join(ROOT, 'louvre.html')
 s = open(f, encoding='utf-8').read()

@@ -46,7 +46,7 @@
   --blob1:rgba(70,100,220,.45); --blob2:rgba(200,80,50,.28); --blob3:rgba(200,150,50,.22); --map-filter:invert(.9) hue-rotate(180deg); color-scheme:dark}
 
 *{box-sizing:border-box}
-body{direction:rtl;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body{direction:rtl;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:1rem;line-height:1.5;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:radial-gradient(40vmax 40vmax at 85% 8%,var(--blob1),transparent 70%),
              radial-gradient(35vmax 35vmax at 5% 45%,var(--blob2),transparent 70%),
@@ -237,6 +237,10 @@ p.small{margin:0;font-size:.88rem;color:var(--ink2)}
 .tbl th{font-weight:800;color:var(--ink2)}
 .pref{display:flex;gap:12px;align-items:center;padding:14px;border-radius:var(--r-md);cursor:pointer}
 .pref .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.pref.fs{flex-wrap:wrap;cursor:default}
+.fsb{display:flex;gap:8px;flex:1 1 100%;min-width:0}
+.fsb button{flex:1;min-width:0;min-height:44px;padding:4px 6px;border-radius:999px;font-weight:700;font-size:.95rem;color:var(--ink2);background:var(--lapis-soft)}
+.fsb button[aria-pressed="true"]{background:var(--glass-strong);color:var(--ink);box-shadow:inset 0 0 0 2px var(--lapis)}
 .pref small{color:var(--ink2);font-size:.85rem}
 .pref input{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:32px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;transition:background .2s;margin:0}
 .pref input::after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .2s}
@@ -288,7 +292,7 @@ p.small{margin:0;font-size:.88rem;color:var(--ink2)}
 
   <div class="secttl" id="progTtl">המסלול</div>
   <div class="list" id="list"></div>
-  <p class="foot-note">החדרים והסגירות לפי אתר הלובר, 21.11.2026. לבדוק ביום הביקור ברשימת <a href="https://www.louvre.fr/en/visit/list-of-available-galleries" target="_blank" rel="noopener">האולמות הפתוחים</a>.</p>
+  <p class="foot-note">החדרים והסגירות לפי אתר הלובר. המידע נבדק ב-<span id="ddate"></span>. לבדוק ביום הביקור ברשימת <a href="https://www.louvre.fr/en/visit/list-of-available-galleries" target="_blank" rel="noopener">האולמות הפתוחים</a>.</p>
 </div>
 
 <div class="fab"><button class="glass" id="fab" hidden></button></div>
@@ -328,6 +332,7 @@ const STOPS={"d703":{"floor":1,"wing":"Denon","title":"חדר 703","name":"ני�
 const ROUTES={"full":[["d703","9:00",10],["d708","9:10",10],["d711","9:20",25],["d710","9:45",30],["d712","10:15",15],["d700","10:30",25],["d702","10:55",20],["d403","11:15",15],["s345","11:30",15],["s_moat","11:45",15],["s_sphinx","12:00",10],["s_eg0","12:10",20],{"lunch":"12:30","txt":"ארוחת צהריים. הכי קרוב: בתי הקפה באולם נפוליאון מתחת לפירמידה (Café Pyramide, Les Comptoirs du Louvre). אחר כך חוזרים לאגף סולי, קומה 0."},["s_lev","13:15",25],["s_per","13:40",20],["s_phoen","14:00",10],["r_meso","14:10",20],["r_khors","14:30",15],["r_assy","14:45",15],["r_mari","15:00",10],["r_marly","15:10",10],["r544","15:20",15],["r_dutch","15:35",20],["r_flem","15:55",15],["r_poussin","16:10",20],["s912","16:30",15],["s917","16:45",10],["s_eg1","16:55",20],["s663","17:15",10]],"short":[["d703","9:00",10],["d711","9:10",25],["d710","9:35",20],["d712","9:55",10],["d700","10:05",20],["d702","10:25",15],["d403","10:40",10],["s345","10:50",10],["s_lev","11:00",15],["s_per","11:15",15],["r_meso","11:30",15],["r_khors","11:45",10],["r_assy","11:55",10]]};
 const PLAN={"-1":{"img":"maps/level-1.png","w":1500,"h":740,"vb":[170,170,1130,340]},"0":{"img":"maps/level0.png","w":1500,"h":726,"vb":[170,180,1130,330]},"1":{"img":"maps/level1.png","w":1500,"h":735,"vb":[170,180,1130,360]},"2":{"img":"maps/level2.png","w":1500,"h":726,"vb":[170,160,1130,270]}};
 const INFO_HTML="<div class=\"info\" style=\"display:flex;flex-direction:column;gap:12px\">\n<h3>שעות וכניסה</h3>\n<dl class=\"kv\">\n<dt>שעות</dt><dd>9:00–18:00. ברביעי ובשישי עד 21:00. כניסה אחרונה שעה לפני הסגירה; פינוי האולמות מתחיל חצי שעה לפני.</dd>\n<dt>סגור</dt><dd>כל יום שלישי, וב-1.1, 1.5 ו-25.12.</dd>\n<dt>קומה 2</dt><dd>ברביעי ובשישי חדרי קומה 2 (ריבלייה 800, סולי 900) נפתחים רק ב-10:30.</dd>\n<dt>כרטיס</dt><dd>‏32 € למי שאינו אזרח האיחוד (כולל ישראלים). מומלץ להזמין שעת כניסה ב-<a href=\"https://ticket.louvre.fr/en\" target=\"_blank\" rel=\"noopener\">ticket.louvre.fr</a>; בין 19.12 ל-4.1 זו חובה. להיזהר מאתרי מכירה חוזרת.</dd>\n<dt>חינם</dt><dd>מתחת לגיל 18. ביום שישי הראשון בחודש אחרי 18:00 (למשל 4.12) הכניסה חינם לכולם.</dd>\n<dt>כניסות</dt><dd>הפירמידה (הראשית). <span class=\"ltr\">Porte des Lions</span>: לבעלי כרטיס בלבד, בדרך כלל התור הקצר ביותר, נסגרת ב-18:00. מעבר ריבלייה: לקבוצות בלבד.</dd>\n<dt>תחבורה</dt><dd>מטרו <span class=\"ltr\">Palais-Royal / Musée du Louvre</span> (קווים 1, 7), עם גישה תת-קרקעית דרך הקרוסל.</dd>\n<dt>תיקים</dt><dd>לוקרים חינם מתחת לפירמידה (עד ‎55×35×20 ס\"מ). מזוודות אסורות.</dd>\n<dt>צילום</dt><dd>מותר לשימוש אישי, בלי פלאש ובלי מקל סלפי.</dd>\n<dt>אוכל</dt><dd>Café Mollien (דנון 1, ליד חדר 700), Café Richelieu-Angelina (ריבלייה 1), בתי הקפה באולם נפוליאון.</dd>\n<dt>אודיוגייד</dt><dd>‏6 € ובלי עברית. אין אפליקציית ביקור רשמית; יש <a href=\"https://collections.louvre.fr/plan\" target=\"_blank\" rel=\"noopener\">מפה אינטראקטיבית</a>.</dd>\n</dl>\n<h3>סגור עכשיו (לפי אתר הלובר, 21.11.2026)</h3>\n<ul>\n<li>אמנות האסלאם (דנון ‎-1/‎-2), עתיקות רומיות (דנון 0), גלריית קמפאנה (סולי 1), גלריית מדיצ'י של רובנס (ריבלייה 2), הציור הספרדי 720–734, חדרים 400–402.</li>\n<li>חדר 709 סגור עד סוף נובמבר. <b>חדר 700</b> (רפסודת המדוזה, החירות) סגור 1–15 בדצמבר.</li>\n<li>גלריית אפולו (705) נפתחה מחדש ביולי 2026, אבל תכשיטי הכתר לא מוצגים מאז השוד באוקטובר 2025. אפשר להציץ בה בדרך מהניקה (703).</li>\n<li>המונה ליזה עדיין בחדר 711. ההעברה לאולם חדש מתוכננת רק לסביבות 2031.</li>\n<li>אין עדיין לוח סגירות לדצמבר. לבדוק שבוע לפני ב<a href=\"https://www.louvre.fr/en/visit/list-of-available-galleries\" target=\"_blank\" rel=\"noopener\">רשימת האולמות הפתוחים</a>.</li>\n</ul>\n<h3>לא מוצגים כרגע</h3>\n<ul><li>יהלום הרג'נט ותכשיטי הכתר – <a href=\"https://collections.louvre.fr/ark:/53355/cl010103121\" target=\"_blank\" rel=\"noopener\">Louvre</a>: לא מוצג: גלריית אפולו פתוחה (לפי לוח החדרים לנובמבר 2026) אך בלי תכשיטים; היהלום מסומן 'לא מוצג' באתר האוסף.</li><li>'האגן הטבילה של סן לואי' – <a href=\"https://collections.louvre.fr/ark:/53355/cl010318774\" target=\"_blank\" rel=\"noopener\">Louvre</a>: לא מוצג: מחלקת האמנות האסלאמית סגורה לשיפוץ; האגן כנראה מושאל לתערוכה בארה\"ב.</li><li>ארון 'צדן מלכתא' מקברי המלכים בירושלים – <a href=\"https://collections.louvre.fr/ark:/53355/cl010165751\" target=\"_blank\" rel=\"noopener\">Louvre</a>: לא מוצג לפי אתר האוסף.</li><li>כנסיית באוויט – אמנות קופטית – <a href=\"https://collections.louvre.fr/ark:/53355/cl010045191\" target=\"_blank\" rel=\"noopener\">Louvre</a>: לא מאומת: רכיבי באוויט שנבדקו מסומנים 'לא מוצג'; חדר הכנסייה המשוחזרת לא אומת.</li><li>לה בל פרונייר – <a href=\"https://collections.louvre.fr/ark:/53355/cl010062372\" target=\"_blank\" rel=\"noopener\">Louvre</a>: Collection record: 'non exposé' (not on display). Reason not stated.</li><li>הקונצרט הכפרי – <a href=\"https://collections.louvre.fr/ark:/53355/cl010062281\" target=\"_blank\" rel=\"noopener\">Louvre</a>: Collection record: 'non exposé' (not on display).</li><li>מחזור מארי דה מדיצ'י – הנחיתה במרסיי – <a href=\"https://collections.louvre.fr/ark:/53355/cl010060820\" target=\"_blank\" rel=\"noopener\">Louvre</a>: Record: Salle 801 Galerie Médicis, but Louvre 'list of available galleries' (2 Nov–1 Dec 2026) marks Galerie Médicis 'Currently closed'.</li><li>טריפטיך משפחת בראק – <a href=\"https://collections.louvre.fr/ark:/53355/cl010061888\" target=\"_blank\" rel=\"noopener\">Louvre</a>: Collection record: 'non exposé'. Was in the Schongauer exhibition (Sully room 130) until 20 Jul 2026.</li><li>דיוקן עצמי עם קוץ (דירר) – <a href=\"https://collections.louvre.fr/ark:/53355/cl010065609\" target=\"_blank\" rel=\"noopener\">Louvre</a>: Collection record: 'non exposé'.</li></ul>\n<h3>רקע: המקרא בלובר</h3>\n<p><b>המזרח הקדום (ריבלייה וסולי 0):</b> חמורבי (המאה ה-18 לפנה\"ס) ומשפט \"עין תחת עין\"; סרגון השני, שכבש את שומרון (ישעיהו כ); תגלת-פלאסר השלישי, שהגלה את צפון ישראל (מלכים ב טו); מישע מלך מואב (מלכים ב ג) – המצבה עם השם יהוה ואולי \"בית דוד\".</p>\n<p><b>פרס:</b> ארמון דריווש בשושן – הרקע לסיפורי אסתר, נחמיה (\"ואני הייתי בשושן הבירה\") ודניאל.</p>\n<p><b>מצרים:</b> שישק (הספינקס של טניס), רעמסס השני ופיתום ורעמסס, תהרקה מלך כוש שיצא נגד סנחריב (מלכים ב יט:9).</p>\n<p><b>הברית החדשה בציור:</b> החתונה בקנה (יוחנן ב), יוחנן המטביל, הצליבה וההובלה לקבר, הסעודה באמאוס (לוקס כד), מות הבתולה.</p>\n<p><b>התנ\"ך בציור:</b> בת שבע של רמברנדט (שמואל ב יא), ארבע העונות של פוסן (גן עדן, רות ובועז, אשכול המרגלים, המבול), משפט שלמה, המן במדבר, אליעזר ורבקה.</p>\n<p><b>נפוליאון וארץ ישראל:</b> \"בונפרטה מבקר את חולי המגפה ביפו\" (חדר 700) – תעמולה על המצור על יפו ב-1799.</p>\n<h3>הסתייגויות</h3>\n<ul><li>מספרי החדרים והסטטוס לקוחים מרשומת כל פריט באתר האוסף של הלובר. הסיכות על המפה מסמנות את אזור החדר בקירוב.</li><li>המפה: תוכנית המוזיאון הרשמית, מאי 2026 (Dream On / Service de la médiation graphique et numérique, musée du Louvre), לשימוש אישי.</li><li>הקשרים המקראיים לפי הדעה המחקרית המקובלת. הקריאה \"בית דוד\" במצבת מישע שנויה במחלוקת.</li></ul>\n<h3>מדריכים נוספים</h3><ul><li><a href=\"https://itzikzi.github.io/british-museum-bible-walk/\" target=\"_blank\" rel=\"noopener\">מדריך למוזיאון הבריטי</a></li><li><a href=\"https://itzikzi.github.io/orsay-walk/\" target=\"_blank\" rel=\"noopener\">מדריך לאורסה</a></li></ul>\n</div>";
+const DATA_DATE="2026-11-21";
 /* DATA-END */
 
 /* ---------- state ---------- */
@@ -335,6 +340,8 @@ const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.par
 let seen=new Set(LS.get('lv-seen',[]));
 let routeKey=LS.get('lv-route','full');
 let prefs=Object.assign({apple:false,spotify:false},LS.get('lv-prefs',{}));
+const applyFs=()=>{document.documentElement.style.fontSize=(100*(prefs.fs||1))+'%'};applyFs();
+const fmtD=d=>+d.slice(8)+'.'+(+d.slice(5,7))+'.'+d.slice(0,4);
 const isApple=([lb,u])=>/podcasts\.apple\.com/.test(u), isSpot=([lb,u])=>/spotify\.com/.test(u);
 const shownListen=p=>p.listen.filter(l=>(prefs.apple||!isApple(l))&&(prefs.spotify||!isSpot(l)));
 const openPanels=new Set();
@@ -376,6 +383,7 @@ function renderClock(){
   if(lateDay(L)) a.push('היום פתוח עד 21:00. חדרי קומה 2 (ריבלייה 800, סולי 900) נפתחים רק ב-10:30.');
   if(L.ymd>='2026-12-19'&&L.ymd<='2027-01-04') a.push('19.12–4.1: חובה להזמין כרטיס עם שעת כניסה מראש.');
   route().forEach(([id])=>{const c=closedNow(STOPS[id],L);if(c)a.push(`${STOPS[id].title}: ${c[2]} עד ${dm(c[1])}.`)});
+  if((Date.parse(L.ymd)-Date.parse(DATA_DATE))/864e5>30) a.push('המידע נבדק לפני יותר מחודש. כדאי לבדוק שעות וסגירות באתר המוזיאון.');
   $('#alert').innerHTML=a.map(t=>`<div class="alert glass">${I.warn}<span>${esc(t)}</span></div>`).join('');
 }
 
@@ -493,15 +501,16 @@ function renderPrefs(){
   $('#shNum').innerHTML='';
   $('#shTitle').textContent='הגדרות';
   $('#shMeta').innerHTML='<span>נשמר בטלפון הזה</span>';
-  $('#shBody').innerHTML=`<div style="display:flex;flex-direction:column;gap:10px"><label class="pref glass"><span class="t"><b>קישורי Apple Podcasts</b><small>הצגת כפתורי Apple ליד כל פרק. באנדרואיד הם לא קופצים לדקה הנכונה.</small></span><input type="checkbox" id="pref-apple" role="switch" ${prefs.apple?'checked':''}></label><label class="pref glass"><span class="t"><b>קישורי Spotify</b><small>הצגת כפתורי Spotify. Spotify לא תמיד קופץ לדקה הנכונה; YouTube כן.</small></span><input type="checkbox" id="pref-spotify" role="switch" ${prefs.spotify?'checked':''}></label></div>`;
+  $('#shBody').innerHTML=`<div style="display:flex;flex-direction:column;gap:10px"><label class="pref glass"><span class="t"><b>קישורי Apple Podcasts</b><small>הצגת כפתורי Apple ליד כל פרק. באנדרואיד הם לא קופצים לדקה הנכונה.</small></span><input type="checkbox" id="pref-apple" role="switch" ${prefs.apple?'checked':''}></label><label class="pref glass"><span class="t"><b>קישורי Spotify</b><small>הצגת כפתורי Spotify. Spotify לא תמיד קופץ לדקה הנכונה; YouTube כן.</small></span><input type="checkbox" id="pref-spotify" role="switch" ${prefs.spotify?'checked':''}></label><div class="pref glass fs" role="group" aria-label="גודל טקסט"><span class="t"><b>גודל טקסט</b></span><div class="fsb">${[['רגיל',1],['גדול',1.15],['גדול מאוד',1.3]].map(([t,v])=>`<button type="button" data-fs="${v}" aria-pressed="${(prefs.fs||1)===v}">${t}</button>`).join('')}</div></div></div>`;
   $('#pref-spotify').onchange=e=>{prefs.spotify=e.target.checked;LS.set('lv-prefs',prefs)};
   $('#shFoot').innerHTML=`<button class="nx" data-close="1"><span>סיום</span></button>`;
   $('#pref-apple').onchange=e=>{prefs.apple=e.target.checked;LS.set('lv-prefs',prefs)};
+  document.querySelectorAll('[data-fs]').forEach(b=>b.onclick=()=>{prefs.fs=+b.dataset.fs;LS.set('lv-prefs',prefs);applyFs();document.querySelectorAll('[data-fs]').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 }
 function renderInfo(){
   $('#shNum').innerHTML='';
   $('#shTitle').textContent='מידע מעשי, רקע ופלייליסט';
-  $('#shMeta').innerHTML='<span>מידע מעשי, נכון ל-21.11.2026</span>';
+  $('#shMeta').innerHTML=`<span>המידע נבדק ב-${fmtD(DATA_DATE)}</span>`;
   $('#shBody').innerHTML=INFO_HTML;
   $('#shFoot').innerHTML=`<button class="glass" id="shareBtn"><span>שיתוף המדריך</span></button><button class="nx" data-close="1"><span>חזרה למפה</span></button>`;
   $('#shareBtn').onclick=async()=>{
@@ -554,6 +563,7 @@ window.addEventListener('hashchange',openFromHash);
 
 /* ---------- info content ---------- */
 /* ---------- boot ---------- */
+$('#ddate').textContent=fmtD(DATA_DATE);
 setRoute(routeKey);
 const nx0=nextStop(); setFloor(nx0?STOPS[nx0].floor:1);
 openFromHash();
