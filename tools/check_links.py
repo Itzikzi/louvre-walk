@@ -22,11 +22,24 @@ def collect(text):
     """Return (urls, pairs): set of URLs and set of (youtube_id, second|None)."""
     t = text.replace("\\/", "/").replace("\\u0026", "&").replace("&amp;", "&")
     urls = set()
-    for m in re.finditer(r"""https?://[^\s"'`<>\\]+""", t):
-        u = m.group().rstrip("\"'\\,.")
+    for m in re.finditer(r"""(["'`]?)(https?://[^\s"'`<>\\]+)""", t):
+        q, start, end, u = m.group(1), m.start(2), m.end(), m.group(2)
+        if q:  # inside quotes the URL runs to the closing quote: Hebrew titles hold ' and escaped "
+            out, end = [], start
+            esc = t[max(0, start - 2):start - 1] == "\\"  # opened by an escaped quote (HTML inside a JS string): closed by one too
+            while end < len(t) and t[end] != q and t[end] not in " \n\t<>":
+                if t[end] == "\\":
+                    if t[end + 1:end + 2] not in ("'", '"') or (esc and t[end + 1] == q):
+                        break
+                    end += 1
+                out.append(t[end])
+                end += 1
+            u = "".join(out)
+        strip = ",." if q else "\"'\\,."
+        u = u.rstrip(strip)
         while u.endswith(")") and u.count(")") > u.count("("):  # keep the ) of Wikipedia-style titles
-            u = u[:-1].rstrip("\"'\\,.")
-        if (re.match(r"""["'`]\s*\+""", t[m.end():m.end() + 4]) or re.search(r"""\b[A-Z_]+\s*=\s*["'`]$""", t[max(0, m.start() - 20):m.start()]) or "${" in u or u.endswith("=")
+            u = u[:-1].rstrip(strip)
+        if (re.match(r"""["'`]\s*\+""", t[end:end + 4]) or re.search(r"""\b[A-Z_]+\s*=\s*["'`]$""", t[max(0, start - 20):start]) or "${" in u or u.endswith("=")
                 or host_in(urlparse(u).hostname or "", SKIP_HOSTS)):
             continue  # JS string prefix / template fragment / own or font hosts
         urls.add(u)
@@ -70,12 +83,24 @@ def selftest():
     const YT=[
      ['rosetta','100 Objects #33',[['YouTube 1','3PVyIV-b5K0',13],['YouTube 2','nSblOYPRbRo',0]],`t`]
     ];
-    const ELAB=[{"key":"rosetta","chk":"100 Objects #33","points":[{"tm":"1:05","txt":"x"},{"tm":"","txt":"y"}]}];'''
+    const ELAB=[{"key":"rosetta","chk":"100 Objects #33","points":[{"tm":"1:05","txt":"x"},{"tm":"","txt":"y"}]}];
+    {"he":"https://he.wikipedia.org/wiki/גאר_ד'אורסה","x":"https://he.wikipedia.org/wiki/ד\"ר_גאשה"}
+    const INFO_HTML="<a href=\"https://example.com/in-json\" target=\"_blank\">x</a>";'''
     urls, pairs = collect(s)
     assert urls == {"https://example.com/a?x=1&y=2", "https://example.com/b&c=1",
-                    "https://www.youtube.com/watch?v=abcdefghijk"}, urls
+                    "https://www.youtube.com/watch?v=abcdefghijk", "https://example.com/in-json",
+                    "https://he.wikipedia.org/wiki/גאר_ד'אורסה", 'https://he.wikipedia.org/wiki/ד"ר_גאשה'}, urls
     assert pairs == {("abcdefghijk", 25), ("abcdefghijk", 36), ("3PVyIV-b5K0", 13),
                      ("nSblOYPRbRo", 0), ("3PVyIV-b5K0", 65), ("3PVyIV-b5K0", None)}, pairs
+    global get
+    real, get = get, lambda u: (200, json.dumps({"query": {
+        "normalized": [{"from": "mona Lisa", "to": "Mona Lisa"}], "redirects": [{"from": "Mona Lisa", "to": "Mona Lisa (painting)"}],
+        "pages": {"1": {"title": "Mona Lisa (painting)"}, "-1": {"title": "Nope", "missing": ""}}}}))
+    wiki_batch(["https://en.wikipedia.org/wiki/mona_Lisa", "https://en.wikipedia.org/wiki/Nope#x", "https://example.com/wiki/Z"])
+    assert _wiki == {"https://en.wikipedia.org/wiki/mona_Lisa": ("OK", "200"),
+                     "https://en.wikipedia.org/wiki/Nope#x": ("BAD", "no such page")}, _wiki
+    get = real
+    _wiki.clear()
     print("selftest OK")
 
 
@@ -112,7 +137,8 @@ def _once(url):
     if True:
         try:
             url = quote(url, safe=":/?#[]@!$&'()*+,;=%~")  # non-ASCII (Hebrew) titles
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            ua = "museum-guide-linkcheck/1.0" if "/w/api.php?" in url else UA  # the API is meant for scripts
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=25) as r:
                 return r.status, r.read(4_000_000).decode("utf-8", "replace"), 0
         except urllib.error.HTTPError as e:
@@ -133,6 +159,39 @@ def wayback(url):
         except Exception:
             _wb[url] = ("UNKNOWN", "wayback %s" % s)
     return _wb[url]
+
+
+_wiki = {}
+
+
+def wiki_batch(urls):
+    """Wikipedia: one API call per 20 titles. Fetching every article page gets the whole host 429."""
+    by = {}
+    for u in urls:
+        p = urlparse(u)
+        if host_in(p.hostname or "", ("wikipedia.org",)) and p.path.startswith("/wiki/") and "#:~:text=" not in u:
+            by.setdefault(p.hostname, {}).setdefault(unquote(p.path[6:]).replace("_", " "), []).append(u)
+    for host, titles in by.items():
+        names = sorted(titles)
+        for i in range(0, len(names), 20):
+            chunk = names[i:i + 20]
+            s, body = get("https://%s/w/api.php?action=query&format=json&redirects=1&titles=%s" % (host, quote("|".join(chunk), safe="")))
+            try:
+                q = json.loads(body)["query"]
+            except Exception:
+                q = None
+            hop = {x["from"]: x["to"] for x in (q or {}).get("normalized", [])}
+            red = {x["from"]: x["to"] for x in (q or {}).get("redirects", [])}
+            pages = list((q or {}).get("pages", {}).values())
+            gone = {x["title"] for x in pages if "missing" in x or "invalid" in x}
+            have = {x["title"] for x in pages} - gone
+            for t in chunk:
+                e = hop.get(t, t)
+                for _ in range(5):  # follow redirect hops
+                    e = red.get(e, e)
+                r = ("OK", "200") if e in have else ("BAD", "no such page") if e in gone else ("UNKNOWN", "api %s" % s)
+                for u in titles[t]:
+                    _wiki[u] = r
 
 
 def norm(s):
@@ -163,6 +222,8 @@ def check_url(url):
     p = urlparse(url)
     if host_in(p.hostname or "", BLOCKED):
         return wayback(url)
+    if url in _wiki:
+        return _wiki[url]
     if "#:~:text=" in url:
         return check_fragment(url)
     if p.hostname == "open.spotify.com":
@@ -215,6 +276,8 @@ def main():
         def run(k):
             return k, (check_yt(k[1], yt[k[1]], n == 1) if k[0] == "yt" else check_url(k[1]))
         _throttled.clear()
+        _wiki.clear()
+        wiki_batch(plain)
         with ThreadPoolExecutor(8) as ex:
             res = dict(ex.map(run, jobs))
         for k, r in res.items():
