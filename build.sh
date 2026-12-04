@@ -2,6 +2,7 @@
 # Wraps louvre.html (the claude.ai Artifact source) into index.html for GitHub Pages:
 # adds the document head, app manifest and service-worker registration.
 # Run after editing louvre.html, and bump VERSION in sw.js.
+# Check links: python3 tools/check_links.py --passes 5
 set -e
 cd "$(dirname "$0")"
 {
