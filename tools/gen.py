@@ -198,6 +198,7 @@ INFO = f'''<div class="info" style="display:flex;flex-direction:column;gap:12px"
 <p><b>נפוליאון וארץ ישראל:</b> "בונפרטה מבקר את חולי המגפה ביפו" (חדר 700) – תעמולה על המצור על יפו ב-1799.</p>
 <h3>הסתייגויות</h3>
 <ul><li>מספרי החדרים והסטטוס לקוחים מרשומת כל פריט באתר האוסף של הלובר. הסיכות על המפה מסמנות את אזור החדר בקירוב.</li><li>המפה: תוכנית המוזיאון הרשמית, מאי 2026 (Dream On / Service de la médiation graphique et numérique, musée du Louvre), לשימוש אישי.</li><li>הקשרים המקראיים לפי הדעה המחקרית המקובלת. הקריאה "בית דוד" במצבת מישע שנויה במחלוקת.</li></ul>
+<h3>מדריכים נוספים</h3><ul><li><a href="https://itzikzi.github.io/british-museum-bible-walk/" target="_blank" rel="noopener">מדריך למוזיאון הבריטי</a></li><li><a href="https://itzikzi.github.io/orsay-walk/" target="_blank" rel="noopener">מדריך לאורסה</a></li></ul>
 </div>'''
 
 def js(x): return json.dumps(x, ensure_ascii=False, separators=(',', ':'))
