@@ -1490,6 +1490,309 @@
     "https://www.louvre.fr/recherche-et-conservation/vie-des-projets/reprise-des-fouilles-a-baouit-moyenne-egypte"
    ],
    "order": 42
+  },
+  {
+   "key": "diana_versailles",
+   "name_he": "דיאנה מוורסאי",
+   "name_orig": "Diane de Versailles",
+   "date": "125–150 לספירה (העתק רומי)",
+   "inv": "Ma 589",
+   "wing": "Sully",
+   "level": 0,
+   "room": 348,
+   "room_name": "Dieux et héros du monde grec antique : Apollon, Artémis, Dionysos",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010278930",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Diana_of_Versailles",
+    "he": "https://he.wikipedia.org/wiki/דיאנה_מוורסאי"
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "ארטמיס (דיאנה ברומית), אלת הציד, צועדת במהירות ומושיטה יד אל החיצים בתיק שעל גבה. לידה איילה. זה העתק רומי מהמאה ה-2 לספירה, של מקור יווני.",
+   "more_he": [
+    "הפסל עמד זמן רב בוורסאי, ומכאן שמו.",
+    "שימו לב לאיילה ולסנדלים המעוטרים, ולראש שחובר מחדש בהדבקה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010278930",
+    "https://en.wikipedia.org/wiki/Diana_of_Versailles",
+    "https://he.wikipedia.org/wiki/דיאנה_מוורסאי"
+   ],
+   "louvre_location_raw": "Sully, [AGER] Salle 348 - Dieux et héros du monde grec antique : Apollon, Artémis, Dionysos",
+   "order": 43
+  },
+  {
+   "key": "zakkur_stele",
+   "name_he": "מצבת זכור מלך חמת",
+   "name_orig": "Stèle de Zakkur",
+   "date": "המאה ה-9 לפנה\"ס",
+   "inv": "AO 8185",
+   "wing": "Sully",
+   "level": 0,
+   "room": 302,
+   "room_name": "Levant - Syrie intérieure, des origines à l'âge du fer",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010120353",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Stele_of_Zakkur",
+    "he": "https://he.wikipedia.org/wiki/כתובת_זכור"
+   },
+   "bible": "מלכים ב יג:3; זכריה ט:1",
+   "tier": 2,
+   "desc_he": "חלק תחתון של מצבה ועליה כתובת בארמית עתיקה. המלך זכור מספר שמלכים בני ברית צרו על העיר חדרך, והוא התפלל לאל בעל שמיין, והאל ענה והציל אותו. בין אויביו נזכר בר-הדד בן חזאל, מלך ארם.",
+   "more_he": [
+    "בן-הדד בן חזאל מופיע גם בתנ\"ך, במלכים ב יג:3. 'חדרך' מופיעה בזכריה ט:1.",
+    "הארמית של הכתובת היא השפה שהפכה אחר כך לשפת האימפריה ולחלק מספרי דניאל ועזרא.",
+    "המצבה נמצאה בכפר אפיס בסוריה. שנהב חזאל נמצא בחדר 230, באגף ריבלייה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010120353",
+    "https://en.wikipedia.org/wiki/Stele_of_Zakkur",
+    "https://he.wikipedia.org/wiki/כתובת_זכור"
+   ],
+   "louvre_location_raw": "Sully, [AO] Salle 302 - Levant - Syrie intérieure, des origines à l'âge du fer, Hors vitrine",
+   "order": 44
+  },
+  {
+   "key": "zimrilim_investiture",
+   "name_he": "ציור \"ההכתרה\" מארמון זמרי-לים",
+   "name_orig": "Peinture de \"l'Investiture\"",
+   "date": "המאה ה-18 לפנה\"ס",
+   "inv": "AO 19826",
+   "wing": "Richelieu",
+   "level": 0,
+   "room": 227,
+   "room_name": "Salle du code d'Hammurabi",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010144553",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Investiture_of_Zimri-Lim",
+    "he": "https://he.wikipedia.org/wiki/הכתרת_זמרי-לים"
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "ציור קיר מארמון מארי שעל נהר פרת. המלך זמרי-לים מקבל את סמל השלטון מהאלה אישתר, שרגלה על אריה. מסביב אלות ועצי דקל. זה אחד מציורי הקיר הבודדים מהתקופה שנשמרו.",
+   "more_he": [
+    "מארי הייתה עיר גדולה במסופוטמיה. בארכיון שלה יותר מ-20,000 לוחות כתב יתדות.",
+    "זמרי-לים היה בן ברית של חמורבי, שהחריב את העיר בסביבות 1761 לפנה\"ס. ציור זה נמצא באותו חדר של חוקי חמורבי."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010144553",
+    "https://en.wikipedia.org/wiki/Investiture_of_Zimri-Lim",
+    "https://he.wikipedia.org/wiki/הכתרת_זמרי-לים"
+   ],
+   "louvre_location_raw": "Richelieu, [AO] Salle 227 - Salle du code d'Hammurabi, Hors vitrine",
+   "order": 45
+  },
+  {
+   "key": "manishtushu_obelisk",
+   "name_he": "אובליסק מניש-טוסו",
+   "name_orig": "Obélisque de Manishtusu",
+   "date": "2340–2200 לפנה\"ס (אכד)",
+   "inv": "SB 20",
+   "wing": "Richelieu",
+   "level": 0,
+   "room": 228,
+   "room_name": "Mésopotamie",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010123454",
+   "wikipedia_url": {
+    "en": null,
+    "he": null
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "עמוד אבן בצורת פירמידה מכוסה כתב יתדות, מאחד מהמלכים הראשונים של אכד. הכתובת, יותר מ-1500 משבצות, מספרת בין השאר שהמלך שלח ספינות על פני 'הים התחתון', הוא המפרץ הפרסי. התבוננו בצפיפות הכתב.",
+   "more_he": [
+    "הוא נמצא בשושן, כמו חוקי חמורבי ומצבת נרם-סין, ככל הנראה אחרי ששללו אותו מלכי עילם.",
+    "מניש-טוסו מלך אכד לפני נרם-סין, שמצבתו באותו חדר."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010123454"
+   ],
+   "louvre_location_raw": "Richelieu, [AO] Salle 228 - Mésopotamie, Hors vitrine",
+   "order": 46
+  },
+  {
+   "key": "karomama",
+   "name_he": "פסל קרומאמה, אשת האל אמון",
+   "name_orig": "Statue de Karomama",
+   "date": "המאה ה-9 לפנה\"ס",
+   "inv": "N 500",
+   "wing": "Sully",
+   "level": 1,
+   "room": 643,
+   "room_name": "De l'an mille à la première domination perse",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010007975",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun",
+    "he": null
+   },
+   "bible": "מלכים א יד:25 (שישק, מאותה שושלת)",
+   "tier": 2,
+   "desc_he": "פסל ברונזה עדין, משובץ בזהב וחומרים נוספים, של אישה ניצבת שמחזיקה סיסטרום, כלי נגינה של כוהנות. קרומאמה הייתה 'אשת האל אמון' בקרנך, תפקיד כוהני בכיר שנשאו נשים ממשפחת המלך. שימו לב לשמלה המשובצת כנוצות.",
+   "more_he": [
+    "קרומאמה חיה בימי השושלת ה-22 של מצרים, שושלתו של שישק, שפלש ליהודה בימי רחבעם (מלכים א יד:25).",
+    "הפסל הגיע ללובר ב-1830, ממסעו של שמפוליון."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010007975",
+    "https://en.wikipedia.org/wiki/Statue_of_Karomama,_the_Divine_Adoratrice_of_Amun"
+   ],
+   "louvre_location_raw": "Sully, [AE] Salle 643 - De l'an mille à la première domination perse, Vitrine 7",
+   "order": 47
+  },
+  {
+   "key": "gebel_el_arak",
+   "name_he": "הסכין מג'בל אל-ערק",
+   "name_orig": "Couteau du Gebel el-Arak",
+   "date": "3600–3200 לפנה\"ס",
+   "inv": "E 11517",
+   "wing": "Sully",
+   "level": 1,
+   "room": 633,
+   "room_name": "L'époque de Nagada",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010007467",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Gebel_el-Arak_Knife",
+    "he": null
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "סכין צור בעלת ידית משנהב היפופוטם, וכל צד שלה מגולף בסצנות. בצד אחד קרב ואנשים עירומים נאבקים, וספינות. בצד אחר ציד ודמות של גבר בין שני אריות. היא קדמה לפירמידות בהרבה.",
+   "more_he": [
+    "דמות של אדם בין אריות, מוטיב שמוכר מאמנות מסופוטמיה.",
+    "הסכין שייכת לתקופת נגאדה, לפני שמצרים אוחדה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010007467",
+    "https://en.wikipedia.org/wiki/Gebel_el-Arak_Knife"
+   ],
+   "louvre_location_raw": "Sully, [AE] Salle 633 - L'époque de Nagada, Vitrine 1",
+   "order": 48
+  },
+  {
+   "key": "barberini_ivory",
+   "name_he": "שנהב ברברייני: הקיסר המנצח",
+   "name_orig": "Feuillet de diptyque en cinq parties : l'Empereur triomphant (Justinien ?)",
+   "date": "525–550",
+   "inv": "OA 9063",
+   "wing": "Richelieu",
+   "level": 1,
+   "room": 501,
+   "room_name": "Charlemagne",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010114082",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Barberini_ivory",
+    "he": null
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "לוח שנהב מורכב מחמישה חלקים, שנעשה בקושטא. במרכזו קיסר רכוב על סוס ומעליו דיוקן של ישו. מסביב שבויים ונושאי מנחות. זהו הלוח היחיד כמעט שלם מדיפטיכון קיסרי שנשמר, וחסר רק הלוח הימני.",
+   "more_he": [
+    "זהות הקיסר שנויה במחלוקת. מציעים את יוסטיניאנוס, אבל לא בטוח.",
+    "הלוח הגיע לאוסף ברברייני ברומא, והלובר קנה אותו ב-1899."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010114082",
+    "https://en.wikipedia.org/wiki/Barberini_ivory"
+   ],
+   "louvre_location_raw": "Richelieu, [OArt] Salle 501 - Charlemagne, Vitrine 7 Barberini",
+   "order": 49
+  },
+  {
+   "key": "harbaville_triptych",
+   "name_he": "טריפטיכון הרבוויל",
+   "name_orig": "Triptyque dit \"Triptyque Harbaville\" : Déisis et saints",
+   "date": "940–960",
+   "inv": "OA 3247",
+   "wing": "Richelieu",
+   "level": 1,
+   "room": 501,
+   "room_name": "Charlemagne",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010112515",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Harbaville_Triptych",
+    "he": null
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "מזבח כיס מתקפל משנהב, מעשה ידי הסדנה בקושטא. בחלק המרכזי ישו יושב על כס ומשני צדיו מרים ויוחנן המטביל מתפללים בעדנו, וסביבם שליחים וקדושים. הוא נחשב לאחד השנהבים הביזנטיים היפים ביותר.",
+   "more_he": [
+    "הוא מהתקופה של השושלת המקדונית (867–1057) בביזנטיון.",
+    "נקרא על שם אספן, לואי-פרנסואה הרבוויל. הלובר קנה אותו ב-1891."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010112515",
+    "https://en.wikipedia.org/wiki/Harbaville_Triptych"
+   ],
+   "louvre_location_raw": "Richelieu, [OArt] Salle 501 - Charlemagne, Vitrine 10 Harbaville",
+   "order": 50
+  },
+  {
+   "key": "kore_samos",
+   "name_he": "הקורה מסאמוס",
+   "name_orig": "Korè de Samos",
+   "date": "570–560 לפנה\"ס",
+   "inv": "MNB 3226 / Ma 686",
+   "wing": "Denon",
+   "level": -1,
+   "room": 170,
+   "room_name": "Grèce préclassique",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010279000",
+   "wikipedia_url": {
+    "en": null,
+    "he": null
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "פסל של נערה ללא ראש, בשמלה ארוכה ובצעיף. על הפסל כתובת: חרמיס הקדיש אותי להרה. כלומר, היא מתנה לאלה הרה, אלת האי סאמוס. הפסל נמצא באי עצמו.",
+   "more_he": [
+    "חסרים הראש, חלק מהכתף והזרוע השמאלית.",
+    "הקורות הן פסלי נערות של התקופה הארכאית ביוון. שימו לב לקפלי הבד שנוגעים בגוף."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010279000"
+   ],
+   "louvre_location_raw": "Denon, [AGER] Salle 170 - Grèce préclassique, Hors vitrine",
+   "order": 51
+  },
+  {
+   "key": "lady_auxerre",
+   "name_he": "הגבירה מאוסר",
+   "name_orig": "Dame d'Auxerre",
+   "date": "640–620 לפנה\"ס",
+   "inv": "Ma 3098 / MND 847",
+   "wing": "Denon",
+   "level": -1,
+   "room": 170,
+   "room_name": "Grèce préclassique",
+   "on_display": true,
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010276874",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Lady_of_Auxerre",
+    "he": "https://he.wikipedia.org/wiki/הגבירה_מאוסר"
+   },
+   "bible": null,
+   "tier": 2,
+   "desc_he": "פסלון אבן של אישה עומדת, ידה על החזה ושיערה בשכבות. היא מחייכת קלות והפנים פשוטים וחלקים. הפסל כנראה מכרתים, בסגנון הדדאלי, שקדם לפסלים היווניים הגדולים.",
+   "more_he": [
+    "לפי הידוע, הפסל נמצא ב-1907 במחסן של מוזיאון בעיר אוסר בצרפת, ומכאן שמו.",
+    "אתר הלובר מציין כמקום היצירה את Eleutherna שבכרתים, בסימן שאלה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010276874",
+    "https://en.wikipedia.org/wiki/Lady_of_Auxerre",
+    "https://he.wikipedia.org/wiki/הגבירה_מאוסר"
+   ],
+   "louvre_location_raw": "Denon, [AGER] Salle 170 - Grèce préclassique, Vitrine 26",
+   "order": 52
   }
  ]
 }

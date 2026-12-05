@@ -1,7 +1,7 @@
 {
  "meta": {
   "generated": "2026-11-21",
-  "count": 49,
+  "count": 68,
   "verification": "Location fields parsed from collections.louvre.fr object JSON (records modified up to Aug 2026). The older host collection.louvre.fr failed TLS on 21 Nov 2026; collections.louvre.fr served the same ark records.",
   "gallery_status_source": "https://www.louvre.fr/en/visit/list-of-available-galleries?day=saturday",
   "closures_relevant_2026_11": [
@@ -1767,6 +1767,619 @@
    ],
    "note": "Collection record: 'non exposé'.",
    "order": 49
+  },
+  {
+   "key": "delacroix_algiers",
+   "name_he": "נשות אלג'יר בדירתן",
+   "name_orig": "Femmes d'Alger dans leur appartement",
+   "artist": "Eugène Delacroix",
+   "date": "1834",
+   "inv": "INV 3824",
+   "wing": "Denon",
+   "level": 1,
+   "room": 700,
+   "room_name": "Salle Mollien, romantisme",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 700 - Salle Mollien, romantisme",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010065869",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Women_of_Algiers",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "ארבע נשים בחדר מקושט באלג'יר: שלוש יושבות ליד נרגילה, ומשרתת מרימה וילון ופונה לצאת. דלקרואה ביקר בעיר ב-1832 ורשם שם סקיצות, ואת הציור צייר בפריז. הסתכלו על האריחים, הבדים והשטיחים: הצבע הוא הנושא האמיתי.",
+   "more_he": [
+    "הוצג בסלון של 1834 והפך לאחד הציורים האהובים של הרומנטיקה הצרפתית.",
+    "ב-1954 וב-1955 צייר פיקאסו 15 גרסאות משלו לאותו ציור.",
+    "הוא תלוי באולם מוליאן (700), לצד רפסודת המדוזה והחירות מובילה את העם."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010065869",
+    "https://en.wikipedia.org/wiki/Women_of_Algiers"
+   ],
+   "order": 50
+  },
+  {
+   "key": "delacroix_chios",
+   "name_he": "הטבח בכיוס",
+   "name_orig": "Scènes des massacres de Scio. Familles grecques attendant la mort ou l'esclavage",
+   "artist": "Eugène Delacroix",
+   "date": "1824",
+   "inv": "INV 3823",
+   "wing": "Denon",
+   "level": 1,
+   "room": 700,
+   "room_name": "Salle Mollien, romantisme",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 700 - Salle Mollien, romantisme",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010065870",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Massacre_at_Chios",
+    "he": "https://he.wikipedia.org/wiki/הטבח_בכיוס_(אז'ן_דלקרואה)"
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "ב-1822, בעיצומו של המרד היווני, הרגו כוחות עות'מאניים רבים מתושבי האי כיוס ושיעבדו אחרים. דלקרואה צייר את הניצולים: משפחות שממתינות למוות או לעבדות, בלי גיבור ובלי מנצח. הציור גדול מאוד, יותר מ-4 מטרים גובה, וצריך לעמוד לידו כדי להרגיש אותו.",
+   "more_he": [
+    "דלקרואה הציג אותו בסלון של 1824. באותה שנה מת ביירון ביוון, והאירופים עקבו בהזדהות אחרי המרד.",
+    "לפי כותרת הציור במקור, הנושא הוא 'משפחות יווניות הממתינות למוות או לעבדות'."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010065870",
+    "https://en.wikipedia.org/wiki/The_Massacre_at_Chios",
+    "https://he.wikipedia.org/wiki/הטבח_בכיוס_(אז'ן_דלקרואה)"
+   ],
+   "order": 51
+  },
+  {
+   "key": "david_sabines",
+   "name_he": "הסבינאיות מפסיקות את הקרב",
+   "name_orig": "Les Sabines",
+   "artist": "Jacques-Louis David",
+   "date": "1799",
+   "inv": "INV 3691",
+   "wing": "Denon",
+   "level": 1,
+   "room": 702,
+   "room_name": "Salle Daru, néoclassicisme",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 702 - Salle Daru, néoclassicisme",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010065426",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Intervention_of_the_Sabine_Women",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "לפי האגדה הרומית, הרומאים חטפו נשים מהשבט הסבינאי ובעליהן באו לנקום. כאן הנשים עצמן, עם ילדיהן, נכנסות בין שני הצבאות ועוצרות את הקרב. דויד התחיל לצייר אחרי שנכלא בימי המהפכה, והציור מדבר על פיוס ועל סוף השנאה. הלוחמים עירומים, כמו פסלים יווניים.",
+   "more_he": [
+    "דויד עבד עליו משנת 1795 עד 1799, בסטודיו שקיבל בלובר.",
+    "הוא הציג אותו בתערוכה נפרדת בלובר, בכרטיס כניסה של 1.80 פרנק, מ-21 בדצמבר 1799.",
+    "באותו חדר תלוי גם הכתרת נפוליאון של אותו צייר."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010065426",
+    "https://en.wikipedia.org/wiki/The_Intervention_of_the_Sabine_Women"
+   ],
+   "order": 52
+  },
+  {
+   "key": "david_recamier",
+   "name_he": "דיוקנה של ז'ולייט רקמייה",
+   "name_orig": "Portrait de Juliette Récamier, née Bernard (1777-1849)",
+   "artist": "Jacques-Louis David",
+   "date": "1800",
+   "inv": "INV 3708",
+   "wing": "Denon",
+   "level": 1,
+   "room": 702,
+   "room_name": "Salle Daru, néoclassicisme",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 702 - Salle Daru, néoclassicisme",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010059215",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Portrait_of_Madame_Récamier",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "אישה צעירה בשמלה לבנה פשוטה, ישובה על ספה נמוכה בחדר כמעט ריק. אין תכשיטים, אין רהיטים עמוסים: רק הספה, הרגליים היחפות והמבט הרגוע אל הצופה. דויד התחיל לצייר אותה באביב 1800 ולא סיים, ואולי זה חלק מהקסם.",
+   "more_he": [
+    "לפי המסופר, רקמייה התעייפה מהישיבות והזמינה דיוקן אצל צייר אחר. דויד נעלב והשאיר את הציור אצלו עד מותו.",
+    "ספה בצורה כזו נקראת עד היום 'רקמייה' בצרפתית."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010059215",
+    "https://en.wikipedia.org/wiki/Portrait_of_Madame_Récamier"
+   ],
+   "order": 53
+  },
+  {
+   "key": "titian_glove",
+   "name_he": "האיש עם הכפפה",
+   "name_orig": "Portrait d'homme, dit L'Homme au gant",
+   "artist": "Titien (Tiziano Vecellio)",
+   "date": "1500–1525",
+   "inv": "INV 757",
+   "wing": "Denon",
+   "level": 1,
+   "room": 711,
+   "room_name": "Salle de la Joconde (Salle des États)",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 711 - Salle de la Joconde, Salle 711 - (Salle des Etats)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010062290",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Man_with_a_Glove",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "דיוקן של צעיר בבגדים כהים על רקע חשוך. הפנים רכים והמבט מהורהר, והכפפה, סימן לעמדה חברתית, מושכת את העין. טיציאן, מגדולי הצבע בוונציה, מצייר כאן מצב רוח יותר מאשר פרטי לבוש. עד היום לא ידוע מי האיש.",
+   "more_he": [
+    "הציור נכנס לאוסף של לואי ה-14 ב-1671, אחרי שנרכש מהאספן אברהרד יבאך.",
+    "הוא תלוי באולם המדינות (711), באותו חדר עם המונה ליזה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010062290",
+    "https://en.wikipedia.org/wiki/Man_with_a_Glove"
+   ],
+   "order": 54
+  },
+  {
+   "key": "mantegna_parnassus",
+   "name_he": "הפרנסוס: מארס ונוס",
+   "name_orig": "Mars et Vénus, dit Le Parnasse",
+   "artist": "Andrea Mantegna",
+   "date": "1496–1497",
+   "inv": "INV 370",
+   "wing": "Denon",
+   "level": 1,
+   "room": 710,
+   "room_name": "Grande Galerie, 2e travée",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 710 - Grande Galerie, Salle 710 - (2e travée)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010059312",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Parnassus_(Mantegna)",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "מארס, אל המלחמה, ונוס, אלת האהבה, עומדים בפתח סלע, והמוזות רוקדות למטה לצלילי הלירה של אפולו. מאנטניה צייר אותו בשביל איזבלה דסטה, מרקיזת מנטובה, לחדר העבודה והאוספים שלה. ההזמנה הגיעה בחורף 1496–1497.",
+   "more_he": [
+    "זה אחד הציורים שהוזמנו לאותו חדר. 'מינרווה מגרשת את הוויצ'ים' של מאנטניה תלוי גם הוא בחדר 710.",
+    "בצדי הציור אפשר לראות את וולקן, אל הנפחים, ואת הסוס המכונף פגסוס."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010059312",
+    "https://en.wikipedia.org/wiki/Parnassus_(Mantegna)"
+   ],
+   "order": 55
+  },
+  {
+   "key": "volterra_david",
+   "name_he": "דוד מנצח את גלית",
+   "name_orig": "David vainqueur de Goliath",
+   "artist": "Daniele da Volterra",
+   "date": "1550–1555",
+   "inv": "INV 566",
+   "wing": "Denon",
+   "level": 1,
+   "room": 712,
+   "room_name": "Grande Galerie, 3e travée",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 712 - Grande Galerie, Salle 712 - (3e travée)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010067107",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/David_and_Goliath_(Daniele_da_Volterra)",
+    "he": null
+   },
+   "bible": "שמואל א יז:49–51",
+   "testament": "OT",
+   "tier": 2,
+   "desc_he": "דוד הנער מנצח את הענק הפלשתי גלית. דניאלה דה וולטרה היה חבר של מיכלאנג'לו, ואפשר לראות את ההשפעה: גופים חזקים ושרירים מודגשים. הוא צייר על לוח אבן כהה (צפחה) ולא על בד, עבור ג'ובאני דלה קאזה, ארכיבישוף בנבנטו.",
+   "more_he": [
+    "בספר שמואל א יז גלית נופל מאבן אחת מהקלע של דוד, ודוד כורת את ראשו בחרבו של גלית.",
+    "הציור הוצע במתנה ללואי ה-14 ב-1715, והגיע מוורסאי ללובר ב-1797."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010067107",
+    "https://en.wikipedia.org/wiki/David_and_Goliath_(Daniele_da_Volterra)"
+   ],
+   "order": 56
+  },
+  {
+   "key": "guercino_lazarus",
+   "name_he": "תחיית אלעזר",
+   "name_orig": "La Résurrection de Lazare",
+   "artist": "Il Guercino (Giovanni Francesco Barbieri)",
+   "date": "1600–1625",
+   "inv": "INV 77",
+   "wing": "Denon",
+   "level": 1,
+   "room": 712,
+   "room_name": "Grande Galerie, 3e travée",
+   "on_display": true,
+   "location_fr": "Denon, [Peint] Salle 712 - Grande Galerie, Salle 712 - (3e travée)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010062241",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Guercino)",
+    "he": null
+   },
+   "bible": "יוחנן יא:38–44",
+   "testament": "NT",
+   "tier": 2,
+   "desc_he": "זה אחד הנסים הגדולים בבשורת יוחנן: ישו קורא לאלעזר מהקבר אחרי ארבעה ימים. גוארצ'ינו, צייר מבולוניה, בנה את הסצנה באור וצל חזקים ובדמויות גדולות וקרובות. חפשו את אלעזר העטוף בתכריכים ואת התגובות של הנוכחים.",
+   "more_he": [
+    "'גוארצ'ינו' פירושו 'פזילן'. זה כינוי של הצייר, ששמו האמיתי ג'ובאני פרנצ'סקו ברביירי.",
+    "ויוון דנון, שהיה אחר כך מנהל הלובר הראשון, קנה את הציור בנאפולי עבור לואי ה-16 ב-1785, ב-26,000 ליברות."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010062241",
+    "https://en.wikipedia.org/wiki/The_Raising_of_Lazarus_(Guercino)"
+   ],
+   "order": 57
+  },
+  {
+   "key": "rembrandt_tobias",
+   "name_he": "המלאך רפאל עוזב את משפחת טוביה",
+   "name_orig": "L'Archange Raphaël quittant la famille de Tobie ou Tobie et sa famille prosternés devant l'ange",
+   "artist": "Rembrandt van Rijn",
+   "date": "1637",
+   "inv": "INV 1736",
+   "wing": "Richelieu",
+   "level": 2,
+   "room": 844,
+   "room_name": "Autour de Rembrandt Harmensz van Rijn",
+   "on_display": true,
+   "location_fr": "Richelieu, [Peint] Salle 844 - Autour de Rembrandt Harmensz van Rijn, dit Rembrandt (1606-1669)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010062024",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Archangel_Raphael_Leaving_Tobias'_Family",
+    "he": null
+   },
+   "bible": "ספר טוביה יב:21–22 (ספר חיצוני)",
+   "testament": "OT",
+   "tier": 2,
+   "desc_he": "המלאך רפאל עלה לשמיים והשאיר את משפחת טוביה כורעת ומתפללת. טוביה האב, שחזר לראות בזכות המלאך, וטוביה הבן, כורעים בתודה לאל. מאחוריהם נשותיהם, אנה ושרה. רמברנדט תפס את הרגע אחרי הנס, כשהאור עוד נשאר באוויר.",
+   "more_he": [
+    "ספר טוביה אינו בתנ\"ך העברי. הוא נכלל בתנ\"ך הקתולי והאורתודוקסי.",
+    "לפי אתר הלובר, אנה ושרה אינן בסצנה כפי שהיא בספר, אבל רמברנדט הוסיף אותן."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010062024",
+    "https://en.wikipedia.org/wiki/The_Archangel_Raphael_Leaving_Tobias'_Family"
+   ],
+   "order": 58
+  },
+  {
+   "key": "poussin_ashdod",
+   "name_he": "המגפה באשדוד",
+   "name_orig": "La Peste d'Asdod",
+   "artist": "Nicolas Poussin",
+   "date": "1630–1631",
+   "inv": "INV 7276",
+   "wing": "Richelieu",
+   "level": 2,
+   "room": 826,
+   "room_name": "Nicolas Poussin (1594-1665) : entre Rome et Paris",
+   "on_display": true,
+   "location_fr": "Richelieu, [Peint] Salle 826 - Nicolas Poussin (1594-1665) : entre Rome et Paris",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010062502",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Plague_of_Ashdod_(Poussin)",
+    "he": "https://he.wikipedia.org/wiki/המגפה_באשדוד_(פוסן)"
+   },
+   "bible": "שמואל א ה:6–12",
+   "testament": "OT",
+   "tier": 2,
+   "desc_he": "הפלשתים לקחו את ארון האלוהים אל אשדוד והעמידו אותו בבית דגון, ומגפה פרצה בעיר. פוסן צייר כיכר עירונית מלאה חולים ומתים, ואנשים שמכסים את האף מפני הריח. זה אחד הציורים הדרמטיים ביותר שלו, מלא פחד ומוות.",
+   "more_he": [
+    "פוסן מכר אותו בעצמו בפברואר או במארס 1631 לסיציליאני בשם פבריציו ואלגרנרה.",
+    "לואי ה-14 רכש אותו ב-1665.",
+    "בחדר הזה גם 'משפט שלמה' ו'אליעזר ורבקה' של פוסן."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010062502",
+    "https://en.wikipedia.org/wiki/Plague_of_Ashdod_(Poussin)",
+    "https://he.wikipedia.org/wiki/המגפה_באשדוד_(פוסן)"
+   ],
+   "order": 59
+  },
+  {
+   "key": "gabrielle_estrees",
+   "name_he": "גבריאל ד'אסטרה ואחת מאחיותיה",
+   "name_orig": "Gabrielle d'Estrées et une de ses soeurs",
+   "date": "סוף המאה ה-16",
+   "inv": "RF 1937 1",
+   "wing": "Richelieu",
+   "level": 2,
+   "room": 824,
+   "room_name": "Seconde École de Fontainebleau",
+   "on_display": true,
+   "location_fr": "Richelieu, [Peint] Salle 824 - Seconde École de Fontainebleau",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010065402",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Gabrielle_d'Estrées_et_une_de_ses_sœurs",
+    "he": "https://he.wikipedia.org/wiki/גבריאל_ד'אסטרה_ואחת_מאחיותיה"
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "שתי נשים עירומות מהמותניים ומעלה ישובות באמבט. אחת מהן, גבריאל ד'אסטרה, מצביטה בעדינות את פטמת השנייה, ובידה של השנייה טבעת. ברקע אישה תופרת. מפרשים את הציור בדרך כלל כרמז ללידה של אחד מילדיו הלא חוקיים של המלך אנרי הרביעי.",
+   "more_he": [
+    "הצייר אלמוני, מבית הספר השני של פונטנבלו.",
+    "ידועות כמה גרסאות של הקומפוזיציה הזו."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010065402",
+    "https://en.wikipedia.org/wiki/Gabrielle_d'Estrées_et_une_de_ses_sœurs",
+    "https://he.wikipedia.org/wiki/גבריאל_ד'אסטרה_ואחת_מאחיותיה"
+   ],
+   "order": 60
+  },
+  {
+   "key": "metsys_moneylender",
+   "name_he": "המלווה ואשתו",
+   "name_orig": "Le prêteur et sa femme",
+   "artist": "Quentin Metsys",
+   "date": "1514",
+   "inv": "INV 1444",
+   "wing": "Richelieu",
+   "level": 2,
+   "room": 814,
+   "room_name": "Humanisme et Réforme",
+   "on_display": true,
+   "location_fr": "Richelieu, [Peint] Salle 814 - Humanisme et Réforme",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010061690",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Money_Changer_and_His_Wife",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "גבר שוקל מטבעות או תכשיט במאזניים, ואשתו מדפדפת בספר תפילות מאויר ומביטה אל הכסף. הצייר ממחיש את המתח בין חמדת ממון לחיים רוחניים. על השולחן מטבעות, פנינים ותכשיטים. חפשו את המראה הקמורה הקטנה: היא משקפת אדם שקורא ליד חלון.",
+   "more_he": [
+    "לפי אתר הלובר, במאה ה-17 אפשר היה עוד לקרוא על המסגרת כתובת מקראית.",
+    "הציור שייך לציור הפלמי הצפוני של ראשית המאה ה-16, בחדר שמוקדש להומניזם ולרפורמה."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010061690",
+    "https://en.wikipedia.org/wiki/The_Money_Changer_and_His_Wife"
+   ],
+   "order": 61
+  },
+  {
+   "key": "gerard_david_cana",
+   "name_he": "החתונה בקנה של ג'רארד דויד",
+   "name_orig": "Les noces de Cana, avec Jean de Sedano, son fils et son épouse",
+   "artist": "Gérard David",
+   "date": "1500–1510",
+   "inv": "INV 1995",
+   "wing": "Richelieu",
+   "level": 2,
+   "room": 818,
+   "room_name": "Peindre pour les marchands",
+   "on_display": true,
+   "location_fr": "Richelieu, [Peint] Salle 818 - Peindre pour les marchands",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010061836",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Marriage_at_Cana_(Gerard_David)",
+    "he": null
+   },
+   "bible": "יוחנן ב:1–11",
+   "testament": "NT",
+   "tier": 2,
+   "desc_he": "הנס הראשון של ישו: מים שהופכים ליין בחתונה בקנה. הצייר הפלמי ג'רארד דויד צייר אותה כחתונה של בני דורו, עם הכלה בצד ימין והאורחים סביב שולחן. בצד שמאל כורע ז'אן דה סדאנו, שמימן את הציור, עם אשתו ובנו. הרקע מזכיר את העיר בריז'.",
+   "more_he": [
+    "זה לוח זיכרון לקבר המשפחה, ולא מזבח. שימו לב לפרטי הסעודה: חיתוך הבשר והגביע המושט מרמזים, לפי הלובר, לקרבן הפסח ולסעודה הקדושה.",
+    "השוו לחתונה בקנה של ורונזה, באולם 711: שם הסצנה ענקית וונציאנית, כאן קטנה וצפונית."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010061836",
+    "https://en.wikipedia.org/wiki/The_Marriage_at_Cana_(Gerard_David)"
+   ],
+   "order": 62
+  },
+  {
+   "key": "watteau_pierrot",
+   "name_he": "פיירו",
+   "name_orig": "Pierrot",
+   "artist": "Jean-Antoine Watteau",
+   "date": "1718–1719",
+   "inv": "MI 1121",
+   "wing": "Sully",
+   "level": 2,
+   "room": 917,
+   "room_name": "Jean-Antoine Watteau (1684-1721)",
+   "on_display": true,
+   "location_fr": "Sully, [Peint] Salle 917 - Jean-Antoine Watteau (1684-1721)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010059617",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Pierrot_(Watteau)",
+    "he": "https://he.wikipedia.org/wiki/פיירו_(אנטואן_ואטו)"
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "דמות לבנה כמעט בגודל אדם עומדת בלי תנועה ומביטה ישר אל הצופה. פיירו הוא הליצן העצוב של הקומדיה האיטלקית. מאחוריו קבוצת שחקנים, ביניהם אחד שרוכב על חמור. ואטו צייר אותו שונה מהציורים הקטנים שלו: גדול, שקט ובודד.",
+   "more_he": [
+    "בעבר קראו לו גם 'ז'יל'.",
+    "וויוון דנון קנה אותו בסביבות 1805 ב-150 פרנק. ב-1869 הוריש אותו ללובר ד\"ר לה קאז."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010059617",
+    "https://en.wikipedia.org/wiki/Pierrot_(Watteau)",
+    "https://he.wikipedia.org/wiki/פיירו_(אנטואן_ואטו)"
+   ],
+   "order": 63
+  },
+  {
+   "key": "la_tour_joseph",
+   "name_he": "יוסף הנגר",
+   "name_orig": "Saint Joseph charpentier",
+   "artist": "Georges de La Tour",
+   "date": "1642–1644",
+   "inv": "RF 1948 27",
+   "wing": "Sully",
+   "level": 2,
+   "room": 912,
+   "room_name": "Georges de La Tour (1593-1652)",
+   "on_display": true,
+   "location_fr": "Sully, [Peint] Salle 912 - Georges de La Tour et Les frères Le Nain, Salle 912 - Georges de La Tour (1593-1652)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010063817",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Joseph_the_Carpenter",
+    "he": "https://he.wikipedia.org/wiki/יוסף_הנגר_(ז'ורז'_דה_לה_טור)"
+   },
+   "bible": "מתי יג:55",
+   "testament": "NT",
+   "tier": 2,
+   "desc_he": "יוסף, אביו המאמץ של ישו, כפוף על עבודת נגרות. ישו הילד מחזיק נר ומאיר לו, והאור כמעט עובר דרך אצבעותיו הדקות. הלובר מתאר את הציור כשקט, אינטימי ומרגש. כאן הקדוש הוא אב עובד ליד בנו.",
+   "more_he": [
+    "הקונטרסט בין עור קמוט של הזקן לעור חלק של הילד הוא לב הציור, לפי הלובר.",
+    "תרם אותו ללובר ב-1948 אספן אנגלי, פרסי מור טרנר, לזכר פול ז'אמו."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010063817",
+    "https://en.wikipedia.org/wiki/Joseph_the_Carpenter",
+    "https://he.wikipedia.org/wiki/יוסף_הנגר_(ז'ורז'_דה_לה_טור)"
+   ],
+   "order": 64
+  },
+  {
+   "key": "ingres_turkish_bath",
+   "name_he": "המרחץ התורכי",
+   "name_orig": "Le bain turc",
+   "artist": "Jean-Auguste-Dominique Ingres",
+   "date": "1862",
+   "inv": "RF 1934",
+   "wing": "Sully",
+   "level": 2,
+   "room": 940,
+   "room_name": "Jean-Auguste-Dominique Ingres (1780-1867)",
+   "on_display": true,
+   "location_fr": "Sully, [Peint] Salle 940 - Jean-Auguste-Dominique Ingres (1780-1867)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010066606",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Turkish_Bath",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "נשים רבות עירומות במרחץ, בישיבה, בעמידה ובריקוד, בתוך מסגרת עגולה. אנגר צייר אותו בגיל 82, כאחד מציוריו האחרונים. הוא מעולם לא ביקר במזרח: מקובל לומר שהושפע מתיאורים של נוסעות.",
+   "more_he": [
+    "הציור נצבע ב-1859 במסגרת מלבנית, ואחר כך הפך לעיגול (טונדו) והושלם ב-1862.",
+    "ללובר הוא הגיע ב-1911, כמתנה של 'ידידי הלובר'."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010066606",
+    "https://en.wikipedia.org/wiki/The_Turkish_Bath"
+   ],
+   "order": 65
+  },
+  {
+   "key": "ingres_valpincon",
+   "name_he": "הרוחצת של ולפינסון",
+   "name_orig": "La baigneuse, dite Baigneuse de Valpinçon",
+   "artist": "Jean-Auguste-Dominique Ingres",
+   "date": "1808",
+   "inv": "RF 259",
+   "wing": "Sully",
+   "level": 2,
+   "room": 940,
+   "room_name": "Jean-Auguste-Dominique Ingres (1780-1867)",
+   "on_display": true,
+   "location_fr": "Sully, [Peint] Salle 940 - Jean-Auguste-Dominique Ingres (1780-1867)",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010066528",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/The_Valpinçon_Bather",
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "אישה עירומה מאחור יושבת על קצה מיטה עם טורבן על הראש. אין פנים ואין סיפור, רק קו הגב החלק והאור. אנגר צייר אותה ברומא ב-1808, כשהיה בן 28.",
+   "more_he": [
+    "אנגר חזר לדמות הזאת בהמשך חייו: היא חוזרת בפינה השמאלית של 'המרחץ התורכי' באותו חדר."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010066528",
+    "https://en.wikipedia.org/wiki/The_Valpinçon_Bather"
+   ],
+   "order": 66
+  },
+  {
+   "key": "erhart_magdalene",
+   "name_he": "מריה מגדלנה",
+   "name_orig": "Sainte Marie Madeleine",
+   "artist": "Gregor Erhart",
+   "date": "1515–1520",
+   "inv": "RF 1338",
+   "wing": "Denon",
+   "level": -1,
+   "room": 169,
+   "room_name": "Gothique tardif",
+   "on_display": true,
+   "location_fr": "Denon, [SCULPT] Salle 169 - Gothique tardif, Vitrine 06",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010093565",
+   "wikipedia_url": {
+    "en": "https://en.wikipedia.org/wiki/Saint_Mary_Magdalene_(Erhart)",
+    "he": null
+   },
+   "bible": "לוקס ח:2; יוחנן כ:1–18",
+   "testament": null,
+   "tier": 2,
+   "desc_he": "פסל עץ של מריה מגדלנה עירומה, שערה הארוך יורד כמו גלימה. גרגור ארהארט, פסל מאוגסבורג, חצב אותו בראשית המאה ה-16. הסתכלו איך השיער מכסה אותה כמו בד.",
+   "more_he": [
+    "הפסל הגיע כנראה מכנסיית מריה מגדלנה במנזר הדומיניקנים באוגסבורג.",
+    "הלובר קנה אותו ב-1902. התוכנית הרשמית של הלובר מסמנת אותו בקומה ‎-1."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010093565",
+    "https://en.wikipedia.org/wiki/Saint_Mary_Magdalene_(Erhart)"
+   ],
+   "order": 67
+  },
+  {
+   "key": "milo_croton",
+   "name_he": "מילון מקרוטונה",
+   "name_orig": "Milon de Crotone",
+   "artist": "Pierre Puget",
+   "date": "1672–1682",
+   "inv": "MR 2075",
+   "wing": "Richelieu",
+   "level": -1,
+   "room": 105,
+   "room_name": "Cour Puget",
+   "on_display": true,
+   "location_fr": "Richelieu, [SCULPT] Salle 105 - Cour Puget, Salle 105 - Partie médiane",
+   "collection_url": "https://collections.louvre.fr/ark:/53355/cl010092130",
+   "wikipedia_url": {
+    "en": null,
+    "he": null
+   },
+   "bible": null,
+   "testament": null,
+   "tier": 2,
+   "desc_he": "מילון, מתאבק יווני מפורסם, ניסה לפצל גזע עץ בידיו, אבל ידו נתפסה בסדק. הוא לכוד, וחיית טרף תוקפת אותו. פוז'ה פיסל את הכאב והחולשה של אדם שהיה חזק מכולם.",
+   "more_he": [
+    "בלוק השיש הגיע לטולון אחרי דצמבר 1670 בפקודת קולבר, והפסל הושלם ב-1682.",
+    "הוא הוצב בפארק ורסאי ב-1683 ונכנס ללובר ב-1819."
+   ],
+   "sources": [
+    "https://collections.louvre.fr/ark:/53355/cl010092130"
+   ],
+   "order": 68
   }
  ]
 }
